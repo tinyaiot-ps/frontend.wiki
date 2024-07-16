@@ -1,0 +1,21 @@
+- NextJS has a really nice [Documentation](https://nextjs.org/docs)
+- Usage of _Typescript_ to have static typing and type annotations ⇒ Cleaner code
+- _Tailwind CSS_: Styling determined by `className` of element ⇒ Easy, clean
+- `app` directoy
+	- Folder structure of code represents URL structure
+	- `page.tsx` file of corresponding directory is rendered when requested by the client
+	- `layout.tsx` applied to every page. Includes authentication and showing/hiding the navigation bar
+	- `globals.css` defines custom CSS classes to be used throughout the app
+		- Especially tooltips to display further information when hovering over a chart/text
+	- `types.ts` defines the types used throughout the app
+		- Currently only `Trashbin` type ⇒ API response from backend always mapped to this type ⇒ Standardized handling
+- `components` directory
+	- Some components used from [shadcn/ui](https://ui.shadcn.com/docs)
+	- Others created ourselves: `LineChart`, `Map`, `NoiseChart`, `LoadingComponent`
+	- In `Heatmap` directory: All files for the heatmap on the dashboard page
+		- Adapted from https://www.react-graph-gallery.com/heatmap
+- `public` directory: Contains static images of the website, e.g. used as markers on the map
+- `.env` file
+	- `NEXT_PUBLIC_BACKEND_URL` must be set to the URL for accessing the backend, e.g. (`http://localhost:5001` when running the backend locally)
+		- Used in the code via: `process.env.NEXT_PUBLIC_BACKEND_URL`
+		- Needs to be prefixed by `NEXT_PUBLIC` to be accessible to the client [Documentation](https://nextjs.org/docs/pages/building-your-application/configuring/environment-variables#bundling-environment-variables-for-the-browser)
