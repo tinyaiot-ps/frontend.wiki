@@ -7,3 +7,8 @@ It consists of four pages:
 4. [[Design Patterns]] details some programming patterns occurring repeatedly in the code.
 
 Last, but not least, the [README](https://github.com/tinyaiot-ps/frontend#tinyaiot-dashboard) of this repo also gives a short overview of the pages and how to get it running locally.
+
+# Contributions
+The frontend team consisted of two students: Sven and Kashif. The contributions are as follows (minor fixes excluded):
+- **Sven**: UI mock, Development of DB schema and API routes with Ahsan (backend), *Map* component (used in *Map* and *Route Planning* page), *Overview* pages, *Project Settings* pages, Graphics (interactive *Heatmap* and *Linechart*) used throughout the app, API calls to backend, documentation
+- **Kashif**: Initial project setup, *Login* page, *Trashbins Overview* page, *Datatable* component (including sorting, filtering, export of data) used throughout the app, API calls to backend
