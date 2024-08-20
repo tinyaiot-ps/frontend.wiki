@@ -1,4 +1,7 @@
-This section gives a brief overview of all subpages that were implemented, what they were used for, and what can still be improved.
+This section gives a brief overview of all subpages that were implemented, what they were used for, and what can still be improved. The figure gives an overview of how the user navigates and which subpages exist.
+
+![FrontendStructure](https://github.com/user-attachments/assets/04da892f-22fb-4ef3-9cc3-ffd34a22422d)
+
 ## 1. **Login** page (`/login`)
 The user is prompted to log in by providing their email and password. The user will be redirected to this page when they are not authenticated.
 Remark: A `/signup` page is currently not implemented (but the functionality is supported by the backend).
