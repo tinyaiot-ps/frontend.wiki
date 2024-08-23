@@ -25,5 +25,5 @@ Here, all project-related settings can be edited. This includes: (1) fill (and b
 Line chart showing the dBFS (decibels relative to full scale) recorded by the microphone. When hovering over a point, the confidence of the TinyML model running on the microphone is shown. Points are classified as irregularities (and shown in red), when they are above the custom set threshold and confidence.
 ## 10. **Project Settings (Noise)** (`/projects/<cityName>/noise/settings`)
 Here, all project-related settings can be edited, including the active time interval (not used yet), noiseThreshold and confidenceThreshold.
-## 11 **Account Settings** (`/settings`)
+## 11. **Account Settings** (`/settings`)
 This page provides the option to log out. Remark: Currently no account settings are implemented, but one could implement a dark/light theme option, localization (english / german), and the option to reset the password.
