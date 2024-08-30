@@ -10,5 +10,5 @@ Last, but not least, the [README](https://github.com/tinyaiot-ps/frontend#tinyai
 
 # Contributions
 The frontend team consisted of two students: Sven and Kashif. The contributions are as follows (minor fixes excluded):
-- **Sven**: UI mock, Development of DB schema and API routes with Ahsan (backend), *Map* component (used in *Map* and *Route Planning* page), *Overview* pages, *Project Settings* pages, Graphics (interactive *Heatmap* and *Linechart*) used throughout the app, API calls to backend, documentation
+- **Sven**: UI mock, Development of DB schema and API routes with Ahsan (backend), Creation of mock data for demo purposes, *Map* component (used in *Map* and *Route Planning* page), *Overview* pages, *Project Settings* pages, Graphics (interactive *Heatmap* and *Linechart*) used throughout the app, API calls to backend, documentation
 - **Kashif**: Initial project setup, *Login* page, *Trashbins Overview* page, *Datatable* component (including sorting, filtering, export of data) used throughout the app, API calls to backend
