@@ -1,8 +1,11 @@
 This section gives a brief overview of all subpages that were implemented, what they were used for, and what can still be improved. The figure gives an overview of how the user navigates and which subpages exist.
 
-![FrontendStructure](https://github.com/user-attachments/assets/04da892f-22fb-4ef3-9cc3-ffd34a22422d)
+<img src="https://github.com/tinyaiot-ps/frontend/wiki/0_FrontendStructure.png" width="80%"/>
 
 ## 1. **Login** page (`/login`)
+
+<img src="https://github.com/tinyaiot-ps/frontend/wiki/1_LoginPage.png" width="80%"/>
+
 The user is prompted to log in by providing their email and password. The user will be redirected to this page when they are not authenticated.
 Remark: A `/signup` page is currently not implemented (but the functionality is supported by the backend).
 Attention: Authentication is checked in `/app/layout.tsx` by checking whether the a token is present. This is a bit unsafe, as it is not checked, whether the token is actually valid. However, the token is checked when making a request to the backend, so no sensitive information is leaked. The only disadvantage is that the user is not directed back to the *Login* page.
