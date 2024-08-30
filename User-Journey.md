@@ -71,10 +71,10 @@ Line chart showing the dBFS (decibels relative to full scale) recorded by the mi
 
 <img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/10_ProjectSettingsNoise.png" height="400px"/>
 
-Here, all project-related settings can be edited, including the active time interval (not used yet), noiseThreshold and confidenceThreshold.
+Here, all project-related settings can be edited, including the active time interval (not used yet), noise threshold and confidence threshold.
 
 ## 11. **Account Settings** (`/settings`)
 
 <img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/11_AccountSettings.png" height="400px"/>
 
-This page provides the option to log out. Remark: Currently no account settings are implemented, but one could implement a dark/light theme option, localization (english / german), and the option to reset the password.
+This page provides the option to log out. Remark: Currently no account settings are implemented, but one could implement a dark/light theme option, localization (English/German), and the option to reset the password.
