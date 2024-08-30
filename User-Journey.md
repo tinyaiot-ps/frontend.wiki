@@ -1,6 +1,6 @@
 This section gives a brief overview of all subpages that were implemented, what they were used for, and what can still be improved. The figure gives an overview of how the user navigates and which subpages exist.
 
-<img src="https://github.com/tinyaiot-ps/frontend/wiki/0_FrontendStructure.png" width="80%"/>
+<img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/0_FrontendStructure.png" height="100px"/>
 
 ## 1. **Login** page (`/login`)
 
