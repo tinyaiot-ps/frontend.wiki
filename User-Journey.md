@@ -1,10 +1,10 @@
 This section gives a brief overview of all subpages that were implemented, what they were used for, and what can still be improved. The figure gives an overview of how the user navigates and which subpages exist.
 
-<img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/0_FrontendStructure.png" height="100px"/>
+<img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/0_FrontendStructure.png" height="200px"/>
 
 ## 1. **Login** page (`/login`)
 
-<img src="https://github.com/tinyaiot-ps/frontend/wiki/1_LoginPage.png" width="80%"/>
+<img src="https://github.com/tinyaiot-ps/frontend/blob/main/wiki/1_LoginPage.png" height="400px"/>
 
 The user is prompted to log in by providing their email and password. The user will be redirected to this page when they are not authenticated.
 Remark: A `/signup` page is currently not implemented (but the functionality is supported by the backend).
